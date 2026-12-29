@@ -39,7 +39,7 @@ B.A., Political Science & Philosophy, 2016
 # Publications
 
 ```{=typst}
-#pub(13, [#strong[Holliday, Derek], Yphtach Lelkes, Ellie M. Mitchell, and Sean J. Westwood. Conditionally Accepted. "America's Political Pulse, a database of democratic attitudes across all levels of U.S. government." #emph[Scientific Data].])
+#pub(13, [#strong[Holliday, Derek], Yphtach Lelkes, Ellie M. Mitchell, and Sean J. Westwood. Forthcoming. "America's Political Pulse, a database of democratic attitudes across all levels of U.S. government." #emph[Scientific Data].])
 #v(0.35em)
 #pub(12, [Walk, Erin, #strong[Derek Holliday], Yphtach Lelkes, and Sean J. Westwood. Forthcoming. #link("https://osf.io/preprints/osf/qacmr")["Defending Democracy or Fueling Division? Admonishing Anti-Democratic Behavior in a Polarized Nation."] #emph[British Journal of Political Science].])
 #v(0.35em)
