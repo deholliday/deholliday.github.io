@@ -3,7 +3,7 @@ title: "Derek E. Holliday"
 subtitle: "Assistant Professor of Political Science<br>The George Washington University"
 about:
   template: trestles
-  image: images/DSC_4866.jpeg
+  image: images/profile.jpg
   image-shape: rounded
   image-width: 14em
   links:
