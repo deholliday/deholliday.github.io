@@ -88,7 +88,7 @@ toc-title: "On this page"
 
 ## Projects in Progress
 
-1. <a href="pdfs/holliday_ai_local_advisor_11222026.pdf" target="_blank" rel="noopener">Can AI be a Local Political Advisor? Evidence from Factorial Experiments of AI Chatbots</a>
+1. <a href="pdfs/holliday_ai_local_advisor_12312026.pdf" target="_blank" rel="noopener">Can AI be a Local Political Advisor? Evidence from Factorial Experiments of AI Chatbots</a>
 
 2. <a href="pdfs/Holliday_JMP_v09012023.pdf" target="_blank" rel="noopener">Is All Politics Presidential? Decomposing partisan patterns in U.S. election outcomes across offices, 1972-2020</a>
 
