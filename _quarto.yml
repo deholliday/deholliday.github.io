@@ -8,6 +8,7 @@ project:
   resources:
     - CNAME
     - data/scholar.json
+    - pdfs/holliday_ai_local_advisor_11222026.pdf
     - js/scholar-badges.js
 
 website:
